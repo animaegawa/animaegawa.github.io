@@ -20,8 +20,8 @@ layout: post
 <li></li>
 
 
-<li> <a href="Locke">統治二論</a> </li>
+<!-- <li> <a href="Locke">統治二論</a> </li> -->
 
-<li> 『家父長制と資本制』 </li>
+<!--<li> 『家父長制と資本制』 </li>-->
 </ul>
 </details>
