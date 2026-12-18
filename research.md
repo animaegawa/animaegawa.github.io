@@ -12,6 +12,10 @@ permalink: /research/
 
 
 **Past Talks**
+- *Seiberg-Witten homotopy and sheaf theory*, [Interactions between quantum and homotopical geometry](https://scgp.stonybrook.edu/archives/47154), Simons Center for Geometry and Physics, Dec 2026.
+- *Genuine equivariant recollement*, [Okayama Autumn Conference](https://sites.google.com/view/j-homotopy-theory/), Okayama University, Aug 2026.
+- *Stable homotopy theory of sheaves and Seiberg-Witten theory*, [空間の代数的・幾何的モデルとその周辺](https://shwaka.github.io/conference/agm2026/), Shinshu University, Aug 2026.
+- *Six operations in differential topology*, [iTHEMS Math seminar](https://ithems.riken.jp/en/events/six-operations-in-differential-topology), RIKEN, May 2026.
 - *A six-functor construction of the Bauer-Furuta invariant*, [LA Topology seminar](https://www.math.ucla.edu/~topology/latop.html), University of South California, March 2026.
 - *A six-functor construction of the Bauer-Furuta invariant*, [Tuesday Seminar on Topology](https://park.itc.u-tokyo.ac.jp/MSF/topology/TuesdaySeminar/index.html), University of Tokyo, Jan 2026.
 - *Seiberg-Witten stable homotopy invariants via $(\infty,2)$-functorial six-operations*, [福岡ホモトピー論セミナー](https://sites.google.com/view/fukuoka-homotopy-2025), Fukuoka University, Dec 2025. 
